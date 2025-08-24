@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejemplos de selectores</title>
+    <style>
+        
+        p{
+            font-weight: 400;
+            font-size: 60px;
+            color:blue;
+        }/*este selector modifica el color de lo que este contenido dentro 
+        de la etiqueta p*/
+        .destacado{
+            font-size: 45px;
+            color: darkgray;
+            font-weight: bold;
+        }/*este selector modifica espesificamente donde esta su identificador
+         tipo class llamado "destacado"*/
+        #importante{
+            font-weight: bolder;
+            color: blueviolet;
+            font-size: 50px;
+        }/*este selector modifica tambien espesificamente donde esta su ID 
+        llamado importante*/
+     div > p{
+        COLOR: DARKGRAY;
+     }
+     H1 + P{
+        COLOR: #8C4966;
+        font-style: ITALIC;
+     }
+     H2~P{
+        COLOR: GRAY;
+        font-style: SERIF;
+     }
+
+    </style>
+</head>
+<body>
+    <p>TEXTO NORMAL</p>
+    <p class="destacado">Texto en negrita</p>
+    <p id="importante">Texto importante</p>
+    <DIV>
+        <P>HIJO DE DIV</P>
+    </DIV>
+    <H1>HERMANO ACYACENTE</H1>
+    <P>P HERMANO DE AYACENTE DE H1</P>
+    <DIV>
+        <H2>HERMANO GENERAL</H2>
+        <P>P HERMNAO GENERAL DE H2</P>
+    </DIV>
+</body>
+</html>

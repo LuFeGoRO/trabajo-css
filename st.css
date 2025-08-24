@@ -1,0 +1,20 @@
+  div  p{
+            color: blue;
+        }/*este selector hace que todos los hijos directos e indirectos "anidados" 
+        de div sean azules */
+        div>p {
+
+            font-weight: bold;
+        }/*este selector hace que solo los hijos directos de p tengan texto en negrita*/
+        /*h2+p {
+            text-decoration: underline;
+        } se elimina este selctor ya que su funcion puede sobreponerse con el selector 
+         de hermano general, ya que como hay dos etiquetas p debajo de h1 no es necesario 
+         poner el mismo selector 2 veces.
+*/
+        h2~p{
+            text-decoration: underline;
+            font-style: italic;
+        }/*hace que tods los hermanos generales de h2 tenga fuente italica 
+        y un subrayado*/
+      

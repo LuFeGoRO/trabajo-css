@@ -1,0 +1,31 @@
+
+ div > table{
+    border: 2px solid black;
+    background-color: lightslategray;
+    border-radius: 8px;
+
+ }/*la tabla organiza y establece los delinieados de la targeta*/
+div img{
+    border: 2px solid black;
+    width: 600;
+}/*remarca el borde de la imagen*/
+div h3{
+    text-align: center;
+    color:blue;
+    font-size: 40px;
+}/*establece el color y el tamaño de h3*/
+ div p{
+    font-size: 20px;
+    text-align: center;
+    color:black;
+    font-style: oblique;
+ }/*establece la ubicacion, tamaño, fuente y tamaño de p*/
+div > button{
+    width: 513px;
+    background-color: lightslategray;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+
+}/*esatblece el tamaño y la forma de los botones*/
